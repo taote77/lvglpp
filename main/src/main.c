@@ -66,9 +66,6 @@ extern void freertos_main(void);
 #include "drivers/wayland/lv_wayland.h"
 
 
-uint16_t window_width =  800;
-uint16_t window_height = 600;
-
 bool fullscreen = false;
 bool maximize = false;
 
@@ -101,7 +98,7 @@ void lv_linux_disp_init(void)
     lv_display_t *disp;
     lv_group_t *g;
 
-    disp = lv_wayland_window_create(window_width, window_height,
+    disp = lv_wayland_window_create(WINDOW_WIDTH, WINDOW_HEIGHT,
             "LVGL Simulator", NULL);
 
     if (fullscreen) {
