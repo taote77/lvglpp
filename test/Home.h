@@ -7,7 +7,7 @@
 #include "core/sys/Event.h"
 #include <memory>
 
-using namespace heygears;
+using namespace lvglpp;
 
 class Home : public ::sys::BaseActivity
 {
