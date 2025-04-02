@@ -40,3 +40,5 @@ include_directories(${PROJECT_NAME}
     ${CMAKE_CURRENT_LIST_DIR}/../lvgl/src/
 )
 
+
+add_subdirectory(i18n_demo)

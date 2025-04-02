@@ -1,5 +1,4 @@
 #include "BindDemo.h"
-#include "SnapShot.h"
 
 #include "core/sys/Navigators.h"
 #include "core/sys/SdlSimulateApplication.h"
