@@ -44,3 +44,5 @@ include_directories(${PROJECT_NAME}
 add_subdirectory(i18n_demo)
 add_subdirectory(qrcode)
 add_subdirectory(remote_ctrl)
+add_subdirectory(img_disp)
+# add_subdirectory(clua)
